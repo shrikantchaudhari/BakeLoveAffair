@@ -3,8 +3,9 @@
    No prices anywhere, on purpose.
 ------------------------------------------------------------------- */
 window.SITE = {
-  // WhatsApp number in international format, digits only, no "+" or spaces.
-  // Example for a German mobile: '4915112345678'
+  // WhatsApp number: kept out of the code on purpose.
+  // It lives in the repo secret WHATSAPP_NUMBER and is filled in here when the
+  // site is published (.github/workflows/deploy.yml). Leave this empty.
   whatsapp: '',
   instagram: 'https://www.instagram.com/bakeloveaffair/',
   handle: '@bakeloveaffair',
